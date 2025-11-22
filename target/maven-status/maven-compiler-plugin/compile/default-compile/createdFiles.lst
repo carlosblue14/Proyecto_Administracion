@@ -1,0 +1,13 @@
+com\mycompany\proyecto_administracion\resources\JakartaEE8Resource.class
+modelo\Solicitud.class
+modelo\Alumno.class
+conexion\BDConnection.class
+controlador\UsuarioServlet.class
+com\mycompany\proyecto_administracion\JakartaRestConfiguration.class
+modelo\DocumentoAdjunto.class
+dao\SolicitudDAO.class
+dao\AlumnoDAO.class
+controlador\SolicitudServlet.class
+dao\UsuarioDAO.class
+controlador\AlumnoServlet.class
+modelo\Usuario.class
